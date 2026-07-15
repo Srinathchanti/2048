@@ -1,0 +1,6 @@
+{
+  "name": "2048",
+  "description": "A beautifully designed 2048 puzzle game with AI solver, multiplayer race mode, and leaderboards, elegantly styled in a modern, premium Apple-inspired dark mode aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
